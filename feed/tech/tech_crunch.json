@@ -7,6 +7,7 @@
     "News"
   ],
   "categories": {
+    "url": "",
     "extractor": "css",
     "locator": [
       ".wp-block-techcrunch-mega-menu-link a"

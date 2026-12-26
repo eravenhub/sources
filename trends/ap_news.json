@@ -1,0 +1,7 @@
+{
+  "extractor": "css",
+  "name": "AP News",
+  "url": "https://apnews.com/",
+  "favicon": "https://apnews.com/favicon.ico",
+  "locator": ".AnClick-TrendingLink .PagePromoContentIcons-text"
+}

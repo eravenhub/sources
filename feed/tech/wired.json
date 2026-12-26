@@ -1,0 +1,86 @@
+{
+  "name": "WIRED",
+  "home-page": "https://www.wired.com",
+  "icon-url": "{home-page}/verso/static/wired-us/assets/favicon.ico",
+  "category": [
+    "Tech",
+    "News"
+  ],
+  "categories": {
+    "url": "",
+    "extractor": "css",
+    "locator": [],
+    "include": {
+      "Gear": "gear"
+    },
+    "exclude": []
+  },
+  "category-url": "{home-page}/category/{category}/?page={page}&format=json",
+  "supports-custom-category": true,
+  "category-articles": {
+    "extractor": "json",
+    "locators": {
+      "container": "$.bundle.containers[0].items.*",
+      "title": "dangerousHed",
+      "excerpt": "dangerousDek",
+      "author": "contributors.items[0].name",
+      "thumbnail": "images.sources.lg.url",
+      "url": "url",
+      "time": "pubDate",
+      "tags": [
+
+      ],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "search-url": "{home-page}/search/?q={query}&page={page}&sort=score desc&format=json",
+  "search-articles": {
+    "extractor": "json",
+    "locators": {
+      "container": "$.search.items.*",
+      "title": "dangerousHed",
+      "excerpt": "dangerousDek",
+      "author": "contributors.items[0].name",
+      "thumbnail": "images.sources.lg.url",
+      "url": "url",
+      "time": "pubDate",
+      "tags": [],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "article": {
+    "extractor": "css",
+    "locators": {
+      "container": "article",
+      "title": "header h1",
+      "excerpt": "header h1+div",
+      "author": "header a.byline",
+      "thumbnail": "header img",
+      "url": "",
+      "time": "header time",
+      "tags": [
+        ".cz-news-tags-wrap a"
+      ],
+      "category": "header .rubric__name",
+      "content": [
+        ".body__inner-container"
+      ]
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "ads": [
+    ".paywall",
+    "div[class*='AdWrapper']+.table-container"
+  ],
+  "headers": {}
+}

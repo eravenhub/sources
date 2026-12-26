@@ -1,13 +1,14 @@
 {
   "name": "Bleeping Computer",
   "home-page": "https://www.bleepingcomputer.com",
-  "icon-url": "https://www.bleepingcomputer.com/favicon.ico",
+  "icon-url": "{home-page}/favicon.ico",
   "category": [
     "Security",
     "Tech",
     "News"
   ],
   "categories": {
+    "url": "",
     "extractor": "",
     "locator": [],
     "include": {
@@ -21,7 +22,7 @@
     },
     "exclude": []
   },
-  "category-url": "https://www.bleepingcomputer.com/{category}/page/{page}/",
+  "category-url": "{home-page}/{category}/page/{page}/",
   "supports-custom-category": true,
   "category-articles": {
     "extractor": "css",

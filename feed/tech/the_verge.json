@@ -1,0 +1,85 @@
+{
+  "name": "The Verge",
+  "home-page": "https://www.theverge.com",
+  "icon-url": "{home-page}/static-assets/icons/favicon-32x32.png",
+  "category": [
+    "Tech",
+    "News"
+  ],
+  "categories": {
+    "url": "",
+    "extractor": "css",
+    "locator": [
+      "nav li a"
+    ],
+    "include": {},
+    "exclude": []
+  },
+  "category-url": "{home-page}/{category}/archives/{page}",
+  "supports-custom-category": true,
+  "category-articles": {
+    "extractor": "css",
+    "locators": {
+      "container": "div[class*='duet--content-cards--content-card']",
+      "title": "a",
+      "excerpt": "",
+      "author": ".jelpeph span",
+      "thumbnail": "img",
+      "url": "a",
+      "time": "time",
+      "tags": [
+        ".loop-card__cat"
+      ],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "ISO 8601",
+    "modifications": []
+  },
+  "search-url": "https://www.theverge.com/search?q={query}&page={page}",
+  "search-articles": {
+    "extractor": "",
+    "locators": {
+      "container": "div[class*='duet--content-cards--content-card']",
+      "title": "a",
+      "excerpt": "",
+      "author": ".jelpeph span",
+      "thumbnail": "img",
+      "url": "a",
+      "time": "time",
+      "tags": [],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "article": {
+    "extractor": "css",
+    "locators": {
+      "container": "article",
+      "title": ".cbn62f1",
+      "excerpt": ".h9mca18",
+      "author": ".t0jcdf2+span",
+      "thumbnail": ".i7ks070",
+      "url": "",
+      "time": ".duet--article--timestamp",
+      "tags": [
+        ".cz-news-tags-wrap a"
+      ],
+      "category": "",
+      "content": [
+        "div[id='zephr-anchor']"
+      ]
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "ads": [
+    ".duet--article--related"
+  ],
+  "headers": {}
+}

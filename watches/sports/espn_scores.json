@@ -1,0 +1,64 @@
+{
+  "name": "ESPN - Scoreboard",
+  "description": "Scoreboard",
+  "category": "Sports",
+  "favicon": "https://www.espn.com/favicon.ico",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard",
+  "options": [
+    {
+      "name": "sport",
+      "description": "ESPN sport slug (for example: football, basketball, baseball, hockey, soccer)",
+      "example": "football",
+      "options": {
+        "extractor": "hardcoded",
+        "container": "",
+        "match": [
+          "football",
+          "basketball",
+          "baseball",
+          "hockey",
+          "soccer"
+        ],
+        "value": ""
+      }
+    },
+    {
+      "name": "league",
+      "description": "ESPN league/category slug (for example: nfl, nba, mlb, nhl, eng.1)",
+      "example": "nfl",
+      "options": {
+        "extractor": "hardcoded",
+        "container": "",
+        "match": [
+          "nfl",
+          "college-football",
+          "nba",
+          "wnba",
+          "mens-college-basketball",
+          "womens-college-basketball",
+          "mlb",
+          "nhl",
+          "eng.1",
+          "usa.1"
+        ],
+        "value": ""
+      }
+    }
+  ],
+  "items": {
+    "extractor": "json",
+    "title": ".events[0].shortName",
+    "subtitle": ".events[0].status.type.detail",
+    "leading": {
+      "top": ".events[0].competitions[0].competitors[1].team.abbreviation",
+      "bottom": ".events[0].competitions[0].competitors[1].score"
+    },
+    "trailing": {
+      "top": ".events[0].competitions[0].competitors[0].team.abbreviation",
+      "bottom": ".events[0].competitions[0].competitors[0].score"
+    },
+    "thumbnail": "",
+    "notes": [],
+    "url": ""
+  }
+}

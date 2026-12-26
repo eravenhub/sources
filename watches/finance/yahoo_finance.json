@@ -1,0 +1,40 @@
+{
+  "name": "Yahoo! Finance",
+  "description": "Get market price of specified stock",
+  "category": "Finance",
+  "favicon": "https://finance.yahoo.com/favicon.ico",
+  "url": "https://query2.finance.yahoo.com/v8/finance/chart/{ticker}",
+  "options": [
+    {
+      "name": "ticker",
+      "description": "Ticker symbol of the stock",
+      "example": "AAPL",
+      "options": {
+        "url": "https://query1.finance.yahoo.com/v1/finance/search?q={query}&quotesCount=6&newsCount=0",
+        "extractor": "json",
+        "container": "$..quotes[*]",
+        "match": [
+          "longname",
+          "symbol"
+        ],
+        "value": "symbol"
+      }
+    }
+  ],
+  "items": {
+    "extractor": "json",
+    "title": ".chart.result.[0].meta.regularMarketPrice",
+    "subtitle": ".chart.result.[0].meta.longName",
+    "leading": {
+      "top": "",
+      "bottom": ""
+    },
+    "trailing": {
+      "top": "",
+      "bottom": ""
+    },
+    "thumbnail": "",
+    "notes": [],
+    "url": "https://finance.yahoo.com/quote/{ticker}"
+  }
+}

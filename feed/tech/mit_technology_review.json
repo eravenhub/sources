@@ -1,0 +1,78 @@
+{
+  "name": "MIT Technology Review",
+  "home-page": "https://www.technologyreview.com",
+  "icon-url": "https://www.technologyreview.com/static/media/favicon.1cfcdb44759a0f93ddf5feb5405dd4cc.ico",
+  "category": [
+    "Tech",
+    "News"
+  ],
+  "categories": {
+    "url": "https://wp.technologyreview.com/wp-json/irving/v1/components?path=/",
+    "extractor": "json",
+    "locator": ["$.page[1].children[*].children[13].children[0].children[0].config.topics[*]"],
+    "include": {},
+    "exclude": []
+  },
+  "category-url": "https://wp.technologyreview.com/wp-json/irving/v1/data/topic_feed?page={page}&orderBy=date&topic={category}&requestType=topic",
+  "supports-custom-category": true,
+  "category-articles": {
+    "extractor": "json",
+    "locators": {
+      "container": "$..feedPosts.*",
+      "title": "config.hed",
+      "excerpt": "config.dec",
+      "author": "",
+      "thumbnail": "children[0].config.src",
+      "url": "config.link",
+      "time": "",
+      "tags": [],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "search-url": "",
+  "search-articles": {
+    "extractor": "",
+    "locators": {
+      "container": "",
+      "title": "",
+      "excerpt": "",
+      "author": "",
+      "thumbnail": "",
+      "url": "",
+      "time": "",
+      "tags": [],
+      "category": "",
+      "content": []
+    },
+    "timezone": "",
+    "date-format": "",
+    "modifications": []
+  },
+  "article": {
+    "extractor": "css",
+    "locators": {
+      "container": "main",
+      "title": "",
+      "excerpt": "",
+      "author": "a[href*=author]",
+      "thumbnail": "",
+      "url": "",
+      "time": "div[class*='contentArticleHeader__publishDate']",
+      "tags": [
+      ],
+      "category": "",
+      "content": ["#content--body"]
+    },
+    "timezone": "",
+    "date-format": "MMMM dd, yyyy",
+    "modifications": []
+  },
+  "ads": [
+  ],
+  "headers": {
+  }
+}

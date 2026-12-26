@@ -1,0 +1,24 @@
+{
+  "name": "CoinMarketCap - Fear & Greed Index",
+  "description": "A powerful tool that analyzes market sentiment to help you make informed crypto investment decisions",
+  "category": "Finance",
+  "favicon": "https://coinmarketcap.com/favicon.ico",
+  "url": "https://api.coinmarketcap.com/data-api/v3/fear-greed/chart?start={timestamp_s:-7d}&end={timestamp_s}",
+  "options": [],
+  "items": {
+    "extractor": "json",
+    "title": ".data.dataList[-1].name",
+    "subtitle": ".data.dataList[-1].btcPrice",
+    "leading": {
+      "top": ".data.dataList[-1].score",
+      "bottom": "Now"
+    },
+    "trailing": {
+      "top": ".data.historicalValues.lastWeek.score",
+      "bottom": "Last Week"
+    },
+    "thumbnail": "",
+    "notes": [],
+    "url": "https://coinmarketcap.com/charts/fear-and-greed-index/"
+  }
+}
